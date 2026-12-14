@@ -1,6 +1,7 @@
 {
   "name": "savvy-lite",
   "owner": { "name": "gigolajulian" },
+  "description": "Low-cost orchestrated delivery for Claude Code on the Pro plan.",
   "plugins": [
     { "name": "savvy-lite", "source": "./plugins/savvy-lite", "description": "Plan once, hand the work to cheap Haiku and Sonnet workers, review what comes back. Built for the Pro plan." }
   ]
