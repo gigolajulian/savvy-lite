@@ -1,0 +1,7 @@
+{
+  "name": "savvy-lite",
+  "version": "0.1.0",
+  "description": "Plan once, hand the work to cheap Haiku and Sonnet workers, review what comes back. A low-cost fork of johnnyvizz/claude-kit savvy-flow for the Pro plan.",
+  "license": "MIT",
+  "keywords": ["skill", "orchestration", "subagents", "haiku", "sonnet", "pro-plan"]
+}
