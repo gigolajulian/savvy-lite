@@ -7,7 +7,7 @@ A low-cost fork of savvy-flow from [johnnyvizz/claude-kit](https://github.com/jo
 ## Install
 
 ```
-claude plugin marketplace add <this repo>
+claude plugin marketplace add gigolajulian/savvy-lite
 claude plugin install savvy-lite@savvy-lite
 ```
 
