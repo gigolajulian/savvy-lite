@@ -1,7 +1,6 @@
 ---
 name: savvy-lite
-description: Low-cost orchestrated delivery for the Pro plan. The session model plans, owns design and reviews; cheap tiered workers (lite-haiku / lite-sonnet / lite-sonnet-careful, lite-opus in reserve) do the implementation. Invoke with /savvy-lite <task>.
-disable-model-invocation: true
+description: Low-cost orchestrated delivery for the Pro plan. The session model plans, owns design and reviews; cheap tiered workers (lite-haiku / lite-sonnet / lite-sonnet-careful, lite-opus in reserve) do the implementation. Use for build work that touches several files or takes several steps (a feature, a refactor, a multi-file fix), or when the user types /savvy-lite <task>.
 argument-hint: <task description>
 ---
 
